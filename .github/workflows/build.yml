@@ -9,7 +9,7 @@ jobs:
   mac:
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - run: |
@@ -18,7 +18,7 @@ jobs:
           else
             bash build.sh
           fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: CornerBlack-arm64
           path: build/CornerBlack-arm64.zip
